@@ -3,6 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08090c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="TEAM ALIENS | Premium Auto Detailing">
+  <meta property="og:description" content="Professional vehicle detailing, paint correction and protection. Where every detail matters.">
   <meta name="description" content="TEAM ALIENS Auto Detailing — professional vehicle detailing, paint correction and protection. Where every detail matters.">
   <title>TEAM ALIENS | Premium Auto Detailing</title>
   <style>
@@ -143,7 +147,63 @@
       section { padding: 65px 0; }
       .footer-inner { flex-direction: column; text-align: center; }
     }
-  </style>
+  
+    .quote-choice { display:flex; align-items:center; gap:12px; margin-top:18px; padding:13px 14px; border:1px solid rgba(226,27,45,.45); background:rgba(226,27,45,.07); border-radius:4px; cursor:pointer; transition:.2s ease; }
+    .quote-choice:hover { border-color:var(--red); background:rgba(226,27,45,.13); }
+    .quote-choice input { width:20px; height:20px; accent-color:var(--red); flex:0 0 auto; cursor:pointer; }
+    .quote-choice span { display:flex; flex-direction:column; line-height:1.35; }
+    .quote-choice strong { font-size:.78rem; text-transform:uppercase; letter-spacing:.06em; }
+    .quote-choice small { color:var(--muted); font-size:.72rem; margin-top:3px; }
+    .quote-checkout { background:linear-gradient(135deg,#101218,#171920); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+    .quote-layout { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:start; }
+    .quote-intro p { color:var(--muted); margin-top:18px; max-width:520px; }
+    .quote-tip { margin-top:28px; padding:17px 19px; border-left:3px solid var(--red); background:rgba(255,255,255,.035); color:#c5c7cd; font-size:.88rem; }
+    .quote-panel { padding:27px; background:#0b0d12; border:1px solid var(--line); border-radius:6px; box-shadow:0 18px 50px rgba(0,0,0,.25); }
+    .quote-panel h3 { font-size:1.45rem; text-transform:uppercase; }
+    .quote-subtitle,.quote-small { color:var(--muted); font-size:.8rem; margin-top:5px; }
+    .quote-items { list-style:none; margin:20px 0; padding:0; }
+    .quote-items li { display:flex; justify-content:space-between; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); color:#e6e7ea; font-size:.88rem; }
+    .quote-items .empty-quote { color:var(--muted); }
+    .quote-total { display:flex; justify-content:space-between; align-items:center; padding:17px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); gap:10px; }
+    .quote-total span { color:#c5c7cd; font-size:.85rem; }
+    .quote-total strong { color:white; font-size:1.45rem; }
+    .quote-field { display:block; color:#e6e7ea; font-size:.78rem; font-weight:700; margin-top:17px; }
+    .quote-field input,.quote-field textarea { display:block; width:100%; margin-top:7px; padding:12px 13px; border:1px solid rgba(220,225,235,.2); border-radius:3px; background:#14171e; color:white; font:inherit; font-weight:400; outline:none; }
+    .quote-field input:focus,.quote-field textarea:focus { border-color:var(--red); }
+    .quote-field textarea { resize:vertical; }
+    .quote-submit { width:100%; margin-top:21px; border:0; cursor:pointer; }
+    .quote-submit:disabled { opacity:.42; cursor:not-allowed; transform:none; filter:none; }
+
+    .invoice-actions { display:flex; gap:10px; flex-wrap:wrap; margin-top:18px; }
+    .invoice-preview { display:none; margin-top:24px; padding:24px; background:#fff; color:#17191f; border-radius:5px; }
+    .invoice-preview.visible { display:block; }
+    .invoice-head { display:flex; justify-content:space-between; gap:18px; align-items:flex-start; border-bottom:2px solid #e21b2d; padding-bottom:16px; }
+    .invoice-head img { width:92px; height:65px; object-fit:contain; background:#090b0f; border-radius:4px; }
+    .invoice-head h3 { margin:0; color:#111; font-size:1.25rem; }
+    .invoice-meta { color:#555; font-size:.78rem; text-align:right; }
+    .invoice-customer { margin:18px 0; font-size:.86rem; color:#333; }
+    .invoice-table { width:100%; border-collapse:collapse; font-size:.82rem; }
+    .invoice-table th,.invoice-table td { padding:10px 7px; border-bottom:1px solid #ddd; text-align:left; }
+    .invoice-table th:last-child,.invoice-table td:last-child { text-align:right; }
+    .invoice-grand { display:flex; justify-content:space-between; padding:15px 7px; font-weight:900; border-top:2px solid #222; margin-top:8px; }
+    .invoice-foot { color:#555; font-size:.75rem; margin-top:14px; }
+    .invoice-small { color:#555; font-size:.72rem; margin-top:7px; }
+    @media print {
+      body * { visibility:hidden !important; }
+      #invoice-preview, #invoice-preview * { visibility:visible !important; }
+      #invoice-preview { display:block !important; position:absolute; left:0; top:0; width:100%; margin:0; box-shadow:none; }
+      .invoice-actions { display:none !important; }
+    }
+
+    @media (max-width:760px) { .quote-layout { grid-template-columns:1fr; gap:30px; } .quote-panel { padding:21px; } }
+
+
+    .gallery-item { margin:0; overflow:hidden; border:1px solid var(--line); background:#101218; border-radius:5px; }
+    .gallery-item img { display:block; width:100%; aspect-ratio:4/3; object-fit:cover; transition:transform .35s ease; }
+    .gallery-item:hover img { transform:scale(1.045); }
+    .gallery-item figcaption { padding:12px 14px; color:#f4f4f5; font-size:.82rem; font-weight:800; letter-spacing:.04em; text-transform:uppercase; }
+
+</style>
 </head>
 <body>
 <header>
@@ -154,7 +214,7 @@
     <nav class="nav-links" aria-label="Main navigation">
       <a href="#home">HOME</a><a href="#services">SERVICES</a><a href="#packages">PACKAGES</a><a href="#addons">ADD-ONS</a><a href="#gallery">GALLERY</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a>
     </nav>
-    <a class="nav-cta" href="https://wa.me/27693254919" target="_blank" rel="noopener">Book on WhatsApp</a>
+    <a class="nav-cta" href="#packages">Book your detail</a>
   </div>
 </header>
 
@@ -167,7 +227,7 @@
         <h1>More than a wash.<br><span>A flawless finish.</span></h1>
         <p>Professional vehicle detailing, paint enhancement and protection. We bring out the best in every finish with care, precision and attention to detail.</p>
         <div class="hero-actions">
-          <a class="button" href="https://wa.me/27693254919" target="_blank" rel="noopener">Book your detail</a>
+          <a class="button" href="#packages">Book your detail</a>
           <a class="button secondary" href="#services">Explore services</a>
         </div>
         <div class="hero-note"><strong>TEAM ALIENS AUTO DETAILING</strong> &nbsp;|&nbsp; Where every detail matters.</div>
@@ -200,7 +260,7 @@
       </div>
       <div class="packages-grid">
         <article class="package">
-          <img class="package-photo" src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=900&q=85" alt="Professional exterior car wash">
+          <img class="package-photo" src="assets/bronze-package.jpg" alt="Blue sports car covered in rich foam during a professional wash">
           <div class="number">01 / BRONZE</div>
           <h3>Bronze</h3>
           <ul>
@@ -211,11 +271,11 @@
           </ul>
           <div class="price">R1,200</div>
           <p class="price-note">Starting price</p>
-          <a class="button" href="https://wa.me/27693254919?text=Hi%20TEAM%20ALIENS%2C%20I%27d%20like%20to%20book%20the%20Bronze%20package." target="_blank" rel="noopener">Book Bronze</a>
+          <label class="quote-choice"><input class="quote-checkbox" type="checkbox" data-name="Bronze" data-price="1200"><span><strong>Select for quote</strong><small>Include Bronze in my quote</small></span></label>
         </article>
 
         <article class="package">
-          <img class="package-photo" src="https://images.unsplash.com/photo-1613214150384-7a9c8f7e7c3d?auto=format&fit=crop&w=900&q=85" alt="Machine polishing a vehicle">
+          <img class="package-photo" src="assets/gold-package.jpg" alt="Gloved detailer wiping a glossy vehicle with a microfiber cloth">
           <div class="number">02 / GOLD</div>
           <h3>Gold</h3>
           <p>Everything included in the Bronze package, plus:</p>
@@ -225,11 +285,11 @@
           </ul>
           <div class="price">R1,800</div>
           <p class="price-note">Starting price</p>
-          <a class="button" href="https://wa.me/27693254919?text=Hi%20TEAM%20ALIENS%2C%20I%27d%20like%20to%20book%20the%20Gold%20package." target="_blank" rel="noopener">Book Gold</a>
+          <label class="quote-choice"><input class="quote-checkbox" type="checkbox" data-name="Gold" data-price="1800"><span><strong>Select for quote</strong><small>Include Gold in my quote</small></span></label>
         </article>
 
         <article class="package featured">
-          <img class="package-photo" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85" alt="Luxury vehicle with a polished finish">
+          <img class="package-photo" src="assets/platinum-package.jpg" alt="Glossy blue luxury sports car with a polished finish">
           <div class="number">03 / PLATINUM</div>
           <h3>Platinum</h3>
           <p>Everything included in the Gold package, plus:</p>
@@ -239,7 +299,7 @@
           </ul>
           <div class="price">R2,400</div>
           <p class="price-note">Starting price</p>
-          <a class="button" href="https://wa.me/27693254919?text=Hi%20TEAM%20ALIENS%2C%20I%27d%20like%20to%20book%20the%20Platinum%20package." target="_blank" rel="noopener">Book Platinum</a>
+          <label class="quote-choice"><input class="quote-checkbox" type="checkbox" data-name="Platinum" data-price="2400"><span><strong>Select for quote</strong><small>Include Platinum in my quote</small></span></label>
         </article>
 
         <article class="package">
@@ -249,7 +309,7 @@
           <p>Paint protection film, from partial coverage to a full installation.</p>
           <div class="price">R3,500</div>
           <p class="price-note">Starting price</p>
-          <a class="button" href="https://wa.me/27693254919?text=Hi%20TEAM%20ALIENS%2C%20I%27d%20like%20a%20quote%20for%20PPF%20installation." target="_blank" rel="noopener">Get PPF quote</a>
+          <label class="quote-choice"><input class="quote-checkbox" type="checkbox" data-name="PPF installation" data-price="3500"><span><strong>Select for quote</strong><small>Include PPF installation in my quote</small></span></label>
         </article>
       </div>
       <p class="pricing-disclaimer">All prices are starting prices. Final pricing may vary depending on vehicle size, condition and selected coverage. Contact us for a confirmed quote.</p>
@@ -265,21 +325,21 @@
       </div>
       <div class="addons-grid">
         <article class="addon-card">
-          <img src="https://images.unsplash.com/photo-1485291571150-772bcfc10da5?auto=format&fit=crop&w=900&q=85" alt="Car headlight restoration">
+          <img src="assets/car-lights-restoration.jpg" alt="Technician polishing a vehicle headlight during car lights restoration" loading="lazy" decoding="async">
           <div class="addon-content">
             <h3>Car lights restoration</h3>
             <div class="addon-price">R350</div>
             <p>Restore clarity and improve the appearance of cloudy headlights.</p>
-            <a class="button" href="https://wa.me/27693254919?text=Hi%20TEAM%20ALIENS%2C%20please%20add%20car%20lights%20restoration%20(R350)%20to%20my%20enquiry." target="_blank" rel="noopener">Add to booking</a>
+            <label class="quote-choice"><input class="quote-checkbox" type="checkbox" data-name="Car lights restoration" data-price="350"><span><strong>Select for quote</strong><small>Include Car lights restoration in my quote</small></span></label>
           </div>
         </article>
         <article class="addon-card">
-          <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=85" alt="Vehicle vinyl lettering">
+          <img src="assets/vinyl-lettering.jpg" alt="Custom Sport Mind lettering on a blue Hyundai vehicle" loading="lazy" decoding="async">
           <div class="addon-content">
             <h3>Vinyl lettering</h3>
             <div class="addon-price">R100</div>
             <p>Custom lettering for a clean, personalised vehicle finish.</p>
-            <a class="button" href="https://wa.me/27693254919?text=Hi%20TEAM%20ALIENS%2C%20please%20add%20vinyl%20lettering%20(R100)%20to%20my%20enquiry." target="_blank" rel="noopener">Add to booking</a>
+            <label class="quote-choice"><input class="quote-checkbox" type="checkbox" data-name="Vinyl lettering" data-price="100"><span><strong>Select for quote</strong><small>Include Vinyl lettering in my quote</small></span></label>
           </div>
         </article>
         <article class="addon-card">
@@ -288,9 +348,59 @@
             <h3>Window tinting</h3>
             <div class="addon-price">From R350</div>
             <p>Partial to full window tint installation. Ask us for a vehicle-specific quote.</p>
-            <a class="button" href="https://wa.me/27693254919?text=Hi%20TEAM%20ALIENS%2C%20I%27d%20like%20a%20window%20tinting%20quote%20(starting%20at%20R350)." target="_blank" rel="noopener">Enquire now</a>
+            <label class="quote-choice"><input class="quote-checkbox" type="checkbox" data-name="Window tinting" data-price="350"><span><strong>Select for quote</strong><small>Include Window tinting in my quote</small></span></label>
           </div>
         </article>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="quote-checkout" id="my-quote">
+    <div class="container quote-layout">
+      <div class="quote-intro">
+        <div class="eyebrow">Your selections</div>
+        <h2>Build your <span>quote.</span></h2>
+        <p>Choose one detailing package, then tick as many add-ons as you need. Review your selections below, then send your request directly to TEAM ALIENS on WhatsApp.</p>
+        <div class="quote-tip"><strong>Good to know:</strong> Select one main package and any add-ons you want. Gold includes Bronze, and Platinum includes Gold, so packages cannot be combined. Prices are starting prices; we will confirm the final quote after checking your vehicle.</div>
+      </div>
+      <div class="quote-panel">
+        <h3>My quote</h3>
+        <p class="quote-subtitle">Your selected services will appear here.</p>
+        <ul id="quote-items" class="quote-items"><li class="empty-quote">No services selected yet.</li></ul>
+        <div class="quote-total"><span>Estimated starting total</span><strong id="quote-total">R0</strong></div>
+        <label class="quote-field">Vehicle make and model
+          <input id="vehicle-details" type="text" placeholder="e.g. VW Polo, Toyota Hilux">
+        </label>
+        <label class="quote-field">Your name (optional)
+          <input id="customer-name" type="text" placeholder="Enter your name">
+        </label>
+        <label class="quote-field">Additional notes (optional)
+          <textarea id="quote-notes" rows="3" placeholder="Tell us about your vehicle or what you need..."></textarea>
+        </label>
+        <button class="button quote-submit" id="create-invoice" type="button" disabled>Create my quote / invoice</button>
+        <p class="quote-small">First create and review your itemised quote. You can print or save it as a PDF, then send the details to WhatsApp.</p>
+        <div class="invoice-preview" id="invoice-preview" aria-live="polite">
+          <div class="invoice-head">
+            <div><h3>TEAM ALIENS AUTO DETAILING</h3><p class="invoice-small">Where every detail matters.</p></div>
+            <img src="assets/team-aliens-logo.png" alt="TEAM ALIENS logo">
+          </div>
+          <div class="invoice-head" style="border:0;padding:14px 0 0">
+            <div><h3 id="invoice-title">QUOTE</h3><div class="invoice-small">Customer quotation / booking estimate</div></div>
+            <div class="invoice-meta"><strong id="invoice-reference"></strong><br><span id="invoice-date"></span></div>
+          </div>
+          <div class="invoice-customer" id="invoice-customer"></div>
+          <table class="invoice-table">
+            <thead><tr><th>Service</th><th>Starting price</th></tr></thead>
+            <tbody id="invoice-lines"></tbody>
+          </table>
+          <div class="invoice-grand"><span>ESTIMATED TOTAL</span><span id="invoice-total">R0</span></div>
+          <p class="invoice-foot">This is a quotation / estimate, not a tax invoice or proof of payment. Prices are starting prices and the final amount must be confirmed by TEAM ALIENS after checking the vehicle, condition and selected coverage.</p>
+          <div class="invoice-actions">
+            <button class="button secondary" id="print-invoice" type="button">Print / Save PDF</button>
+            <button class="button" id="send-invoice-whatsapp" type="button">Send quote to WhatsApp</button>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -298,15 +408,39 @@
   <section class="gallery" id="gallery">
     <div class="container">
       <div class="section-head">
-        <div class="eyebrow">The finish speaks</div>
-        <h2>Detailing <span>gallery</span></h2>
-        <p>Replace these sample images with your own completed detailing work to show customers your results.</p>
+        <div class="eyebrow">Explore our services</div>
+        <h2>Packages &amp; <span>add-ons gallery</span></h2>
+        <p>Browse the services available at TEAM ALIENS AUTO DETAILING.</p>
       </div>
       <div class="gallery-grid">
-        <img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=700&q=85" alt="Professional car detailing">
-        <img src="https://images.unsplash.com/photo-1613214150384-7a9c8f7e7c3d?auto=format&fit=crop&w=700&q=85" alt="Vehicle polishing">
-        <img src="https://images.unsplash.com/photo-1601362840469-51e4d8d58785?auto=format&fit=crop&w=700&q=85" alt="Luxury vehicle">
-        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=700&q=85" alt="Sports car">
+        <figure class="gallery-item">
+          <img src="assets/bronze-package.jpg" alt="Bronze detailing package - vehicle wash and exterior care" loading="lazy" decoding="async">
+          <figcaption>Bronze Package</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="assets/gold-package.jpg" alt="Gold detailing package - professional vehicle detailing" loading="lazy" decoding="async">
+          <figcaption>Gold Package</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="assets/platinum-package.jpg" alt="Platinum detailing package - premium polished vehicle finish" loading="lazy" decoding="async">
+          <figcaption>Platinum Package</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="assets/ppf-no-person.jpg" alt="Paint protection film finish on a vehicle, without an installer" loading="lazy" decoding="async">
+          <figcaption>PPF Installation</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="assets/vinyl-lettering.jpg" alt="Custom vinyl lettering on a vehicle" loading="lazy" decoding="async">
+          <figcaption>Vinyl Lettering</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="assets/car-lights-restoration.jpg" alt="Car headlight restoration service" loading="lazy" decoding="async">
+          <figcaption>Car Lights Restoration</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Vehicle window tinting service" loading="lazy" decoding="async">
+          <figcaption>Window Tinting</figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -342,6 +476,111 @@
 </footer>
 <script>
   document.getElementById("year").textContent = new Date().getFullYear();
+
+  const quoteCheckboxes = [...document.querySelectorAll(".quote-checkbox")];
+  const quoteItems = document.getElementById("quote-items");
+  const quoteTotal = document.getElementById("quote-total");
+  const createInvoiceButton = document.getElementById("create-invoice");
+  const invoicePreview = document.getElementById("invoice-preview");
+  let currentInvoiceMessage = "";
+  const money = amount => "R" + amount.toLocaleString("en-ZA");
+
+  function updateQuote() {
+    const selected = quoteCheckboxes.filter(box => box.checked);
+    quoteItems.innerHTML = "";
+    if (!selected.length) {
+      const empty = document.createElement("li");
+      empty.className = "empty-quote";
+      empty.textContent = "No services selected yet.";
+      quoteItems.appendChild(empty);
+    } else {
+      selected.forEach(box => {
+        const item = document.createElement("li");
+        const name = document.createElement("span");
+        const price = document.createElement("strong");
+        name.textContent = box.dataset.name;
+        price.textContent = money(Number(box.dataset.price));
+        item.append(name, price);
+        quoteItems.appendChild(item);
+      });
+    }
+    const total = selected.reduce((sum, box) => sum + Number(box.dataset.price), 0);
+    quoteTotal.textContent = money(total);
+    createInvoiceButton.disabled = selected.length === 0;
+    invoicePreview.classList.remove("visible");
+  }
+
+  quoteCheckboxes.forEach(box => box.addEventListener("change", () => {
+    // Main packages include the lower-tier package benefits, so only one main package can be selected.
+    if (box.checked && box.closest(".package")) {
+      document.querySelectorAll(".package .quote-checkbox").forEach(other => {
+        if (other !== box) other.checked = false;
+      });
+    }
+    updateQuote();
+  }));
+
+  function buildInvoice() {
+    const selected = quoteCheckboxes.filter(box => box.checked);
+    if (!selected.length) return null;
+    const total = selected.reduce((sum, box) => sum + Number(box.dataset.price), 0);
+    const vehicle = document.getElementById("vehicle-details").value.trim();
+    const customer = document.getElementById("customer-name").value.trim();
+    const notes = document.getElementById("quote-notes").value.trim();
+    const now = new Date();
+    const reference = "TA-" + now.getFullYear() +
+      String(now.getMonth() + 1).padStart(2, "0") +
+      String(now.getDate()).padStart(2, "0") + "-" +
+      String(now.getHours()).padStart(2, "0") +
+      String(now.getMinutes()).padStart(2, "0");
+    const dateText = now.toLocaleDateString("en-ZA", { year:"numeric", month:"long", day:"numeric" });
+
+    document.getElementById("invoice-reference").textContent = "Quote ref: " + reference;
+    document.getElementById("invoice-date").textContent = dateText;
+    document.getElementById("invoice-customer").textContent =
+      "Customer: " + (customer || "Not provided") + " | Vehicle: " + (vehicle || "Not provided");
+    const tbody = document.getElementById("invoice-lines");
+    tbody.innerHTML = "";
+    selected.forEach(box => {
+      const row = document.createElement("tr");
+      const service = document.createElement("td");
+      const price = document.createElement("td");
+      service.textContent = box.dataset.name;
+      price.textContent = money(Number(box.dataset.price));
+      row.append(service, price);
+      tbody.appendChild(row);
+    });
+    document.getElementById("invoice-total").textContent = money(total);
+
+    const lines = [
+      "Hello TEAM ALIENS AUTO DETAILING. Please see my quote request:",
+      "Quote reference: " + reference,
+      "Date: " + dateText,
+      "",
+      ...selected.map(box => "- " + box.dataset.name + ": " + money(Number(box.dataset.price)) + " (starting price)"),
+      "",
+      "Estimated total: " + money(total),
+      "Customer: " + (customer || "Not provided"),
+      "Vehicle: " + (vehicle || "Not provided"),
+      "Notes: " + (notes || "None"),
+      "",
+      "Please confirm the final price and availability. Thank you."
+    ];
+    currentInvoiceMessage = lines.join("\n");
+    invoicePreview.classList.add("visible");
+    invoicePreview.scrollIntoView({ behavior:"smooth", block:"start" });
+    return reference;
+  }
+
+  createInvoiceButton.addEventListener("click", buildInvoice);
+  document.getElementById("print-invoice").addEventListener("click", () => window.print());
+  document.getElementById("send-invoice-whatsapp").addEventListener("click", () => {
+    if (!currentInvoiceMessage) return;
+    const url = "https://wa.me/27693254919?text=" + encodeURIComponent(currentInvoiceMessage);
+    window.open(url, "_blank", "noopener,noreferrer");
+  });
+
+  updateQuote();
 </script>
 </body>
 </html>
